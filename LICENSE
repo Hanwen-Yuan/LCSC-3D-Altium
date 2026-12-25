@@ -1,0 +1,67 @@
+LCSC 3D & Altium Non-Commercial Share-Alike License Version 1.0
+Copyright (c) 2026 LCSC 3D & Altium contributors. All rights reserved.
+
+SCOPE
+This license applies to the original application code and documentation in this
+repository. Third-party software is licensed separately under its own terms;
+see THIRD_PARTY_NOTICES.md and the bundled license files. Nothing in this
+license adds restrictions to the rights granted by third-party licenses.
+
+1. Permission
+Permission is granted to use, copy, study, modify, and distribute the original
+project code solely for non-commercial purposes, provided that all conditions
+in this license are followed.
+
+2. Non-commercial use only
+Commercial use is prohibited without prior written permission from the
+copyright holders. Commercial use includes, but is not limited to:
+- selling or licensing the software or a modified version;
+- including the software in a paid product or service;
+- using the software to provide a paid, hosted, or consulting service;
+- bundling the software with commercial hardware or software; and
+- using the software in an organization for a commercial purpose.
+
+3. Attribution
+Every copy, distribution, or modified version must clearly credit
+"LCSC 3D & Altium contributors" and link to the project repository in a
+reasonable location. Copyright notices, this license, and existing attribution
+notices must be preserved in source distributions and documentation.
+
+4. Share-alike and source availability
+If you distribute a modified version, you must:
+- make the complete corresponding source code available to recipients;
+- identify the significant changes made to the original project; and
+- distribute the modified version under this same license.
+If you distribute a binary version of a modified work, you must provide the
+corresponding source code and this license at no additional charge and in a
+reasonable manner.
+
+5. Third-party components
+The bundled npnp software requires the attribution "npnp by kurveno" and the
+link https://github.com/kurveno/npnp. Its license also contains seex notices.
+All third-party copyright, license, source-availability, and relinking
+requirements must be followed independently of this project license.
+
+6. Restrictions
+You may not remove or obscure attribution, copyright, or license notices.
+No trademark rights, patent rights, or other intellectual-property rights are
+granted except for the limited copyright permissions expressly stated here.
+
+7. Disclaimer
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDERS OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+8. Termination
+Any rights granted under this license terminate automatically if you violate
+these terms. Rights may be reinstated only by written permission from the
+copyright holders.
+
+NOTE
+This is a source-available, non-commercial license. It is not an OSI-approved
+open-source license and must not be relabeled as MIT, Apache-2.0, GPL, or
+another license that permits unrestricted commercial use.
