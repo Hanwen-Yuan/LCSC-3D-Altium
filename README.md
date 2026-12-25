@@ -102,10 +102,6 @@ LCSC-3D-Altium/
 └─ GITHUB_UPLOAD.md             # 中文上传与 Release 教程
 ```
 
-## 发布到 GitHub
-
-完整的网页上传、Git 命令、仓库设置、Release 和后续更新步骤见 **[GITHUB_UPLOAD.md](GITHUB_UPLOAD.md)**。EXE 应作为 Release 附件发布，不要提交进源码历史。
-
 ## 数据与商标
 
 本项目不是嘉立创、立创商城、EasyEDA、Altium 或 Microsoft 的官方产品。器件数据、模型、数据手册及各自商标归相应权利人所有；使用者还需遵守数据来源网站的使用条款。输出文件在用于生产前应由工程师复核封装、引脚、3D 方向和尺寸。
